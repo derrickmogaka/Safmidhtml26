@@ -1,0 +1,24 @@
+.fruits{
+    background-color: blueviolet;
+    border: 2px solid black;
+    padding: 15px;
+    margin: 15px;
+    text-align:center ;
+    color: white;
+    font-size: 28px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.car{
+    background-color: rgba(156, 245, 13, 0.89);
+    border: 3px solid blue;
+    padding: 17px;
+    margin: 17px;
+    text-align: center;
+    color: rgb(255, 0, 212);
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#comp{
+    background-color: blue;
+}
